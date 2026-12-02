@@ -1,13 +1,13 @@
-# Clania
+### > whoami
 
-```text
-> whoami
-Clania — student based in Jakarta, Indonesia, interested in building software and web applications.
+Clania — student based in Jakarta, Indonesia, building web projects and exploring software development.
 
-> cat about.txt
-I work on web and software projects, from frontend experiences to backend systems. My public projects explore technologies including PHP, Python, Java, and HTML. I enjoy learning by building and collaborating on practical projects.
+### > cat about.txt
 
-> ./contact.sh
-site    https://clemoryn.my.id/
-github  https://github.com/Clemoryn
-```
+I enjoy building practical web and software projects, from frontend experiences to backend systems. My projects include work with PHP, Python, Java, and HTML.
+
+### > ./contact.sh
+
+[![Website](https://img.shields.io/badge/Website-clemoryn.my.id-181717?style=flat-square&logo=googlechrome&logoColor=white)](https://clemoryn.my.id/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Clania-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/claniae/)
+[![GitHub](https://img.shields.io/badge/GitHub-Clemoryn-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Clemoryn)
